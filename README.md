@@ -22,6 +22,7 @@
 
 - [ChatGPT 教你如何通过雅思考试，你的私人外教](https://www.bilibili.com/video/BV1AL411o7Ea/?spm_id_from=333.337.search-card.all.click&vd_source=6aee5270e67856e323fcf7c9ee92d174)
 - [ChatGPT 结合 Excel、Python 高效处理数据和科研绘图](https://www.bilibili.com/video/BV1oc411H7y9/?spm_id_from=333.337.search-card.all.click&vd_source=6aee5270e67856e323fcf7c9ee92d174)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 - [爆笑？实测 ChatGPT48 个应用实例后【所长 bibabo】](https://www.bilibili.com/video/BV1UD4y1A7Mu/?spm_id_from=333.337.search-card.all.click&vd_source=6aee5270e67856e323fcf7c9ee92d174)
 - [ChatGPT 与 iOS 快捷指令联动实例：1 分钟搓一个屏幕翻译机器](https://www.bilibili.com/video/BV1aX4y1t7CM)
 - [ChatGPT 神助攻：轻松掌握 AE 脚本与表达式编写，提高创作效率与质量！](https://www.bilibili.com/video/BV1eM4y1C723)
